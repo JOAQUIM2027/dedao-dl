@@ -1,0 +1,49 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, build with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+coverage.txt
+
+# Python
+*.pyc
+
+.vscode
+.idea
+dist/
+*_token
+downloader/*.jpg
+
+# Ignore compiled binaries（锚定仓库根目录，避免误伤 skills/dedao-dl 等同名目录）
+# - native
+/dedao-dl
+# - gox builds
+/dedao-dl_*
+
+.cache/*
+
+# macOS
+.DS_Store
+
+output/
+config.json
+webui/node_modules/
+
+# Development artifacts with personal data
+debug*.txt
+debug*.json
+*.lst
+GROUP_*.md
+REFACTORING_*.md
+CODE_REVIEW_*.md
+
+CLAUDE.md
+.claude/*
+.cursor/*
