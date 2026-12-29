@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/JoshVarga/svgparser v0.0.0-20200804023048-5eaba627a7d1
 	github.com/PuerkitoBio/goquery v1.11.0
-	github.com/SebastiaanKlippert/go-wkhtmltopdf v1.9.3
+	github.com/SebastiaanKlippert/go-wkhtmltopdf v1.9.4
 	github.com/dgraph-io/badger/v4 v4.9.6
 	github.com/gin-gonic/gin v1.11.0
 	github.com/go-resty/resty/v2 v2.17.2
